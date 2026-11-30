@@ -21,7 +21,7 @@
 - I feel curious and happy
 - I talk more and smile more
 
-## Question 4: Sleep is your superpower (video points)
+## Question 4: Sleep is your superpower 
 
 - Sleep is a basic need of the brain and body
 - Sleep before learning helps the brain take in new things
@@ -41,7 +41,7 @@
 - Use the bed only for sleeping, not for work or study
 - If sleep does not come, get up and return when sleepy
 
-## Question 6: Brain Changing Benefits of Exercise (video points)
+## Question 6: Brain Changing Benefits of Exercise
 
 - One workout raises dopamine, serotonin and noradrenaline, so the mood gets better
 - Focus and attention stay better for at least two hours after exercise
